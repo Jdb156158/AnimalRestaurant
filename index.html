@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#ffefcd">
+  <title>爪爪汉堡屋 · 开饭啦</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Ctext y='47' font-size='50'%3E🍔%3C/text%3E%3C/svg%3E">
+  <style>
+    *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+    body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;overflow:hidden;
+      background:#fff0cf;background-image:linear-gradient(90deg,#ea962515 50%,transparent 50%),linear-gradient(#ea962515 50%,transparent 50%);background-size:58px 58px}
+    #table{position:fixed;inset:0;pointer-events:none}
+    main{position:relative;width:min(100vw,50.905vh);width:min(100vw,50.905dvh);aspect-ratio:450/884;border-radius:22px;overflow:hidden;background:#ffda9e;box-shadow:0 0 0 5px #fff9eb,0 14px 52px #7a441c44}
+    #game{width:100%;height:100%;display:block;touch-action:none;user-select:none}
+    #buttons{position:absolute;inset:0;pointer-events:none}
+    button{pointer-events:auto;cursor:pointer;position:absolute;border:0;background:none;border-radius:18px;padding:0;touch-action:manipulation;outline:none}
+    button:focus-visible{outline:3px dashed #147ea0;outline-offset:-2px}
+    .reader{position:fixed;clip-path:inset(100%);pointer-events:none}
+    @media(max-width:580px),(max-height:690px){main{border-radius:0;box-shadow:none}}
+  </style>
+</head>
+<body>
+<canvas id="table" aria-hidden="true"></canvas>
+<main aria-label="爪爪汉堡屋">
+  <canvas id="game" aria-label="根据客人的订单，点选食材最上排的盒子。备餐台有六个位置。"></canvas>
+  <div id="buttons"></div><div class="reader" role="status" id="live"></div>
+</main>
+<script src="art.js"></script><script src="kitchen.js"></script><script src="game.js"></script>
+</body></html>
